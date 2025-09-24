@@ -16,4 +16,4 @@
 
 ## Developer
 
-*Daniel Sánchez Parra
+* Daniel Sánchez Parra
