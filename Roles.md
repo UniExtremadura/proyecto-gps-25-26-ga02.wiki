@@ -1,19 +1,19 @@
-* ## Product Owner
+**## Product Owner**
 
 *  Jorge Regalado del Barco
 
-* ## Tech Lead
+**## Tech Lead**
 
 * Jorge Morgado González
 
-* ## Scrum Master
+**## Scrum Master**
 
 * Juan Barco Gil
 
-* ## DevOps/QA
+**## DevOps/QA**
 
 * Santiago Rodríguez-Arias Martínez-Berná
 
-* ## Developer
+**## Developer**
 
 *Daniel Sánchez Parra
