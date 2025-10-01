@@ -15,8 +15,8 @@
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Participantes 👥</th>
     <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
       <ul style="margin: 0; padding-left: 20px;">
-        <li>Grupo GA02 Completo</li>
-        <li>Javier Berrocal (Profesor)</li>
+        <li>Grupo GA02 Completo.</li>
+        <li>Javier Berrocal (Profesor).</li>
       </ul>
     </td>
   </tr>
@@ -35,7 +35,7 @@
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Errores encontrados 🛑</th>
     <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
       <ul style="margin: 0; padding-left: 20px;">
-        <li>Se medía de forma incorrecta la duración de las reuniones</li>
+        <li>Se medía de forma incorrecta la duración de las reuniones.</li>
       </ul>
     </td>
   </tr>
@@ -43,8 +43,8 @@
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Objetivos propuestos 🎯</th>
     <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
       <ul style="margin: 0; padding-left: 20px;">
-        <li>User Story Mapping</li>
-        <li>Historias de usuario</li>
+        <li>User Story Mapping.</li>
+        <li>Historias de usuario.</li>
       </ul>
     </td>
   </tr>
@@ -52,8 +52,8 @@
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Conclusiones ✔</th>
     <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
       <ul style="margin: 0; padding-left: 20px;">
-        <li>No hay problema por poner requisitos de más, y luego quitarlos</li>
-        <li>Resueltas dudas sobre Team Charter</li>
+        <li>No hay problema por poner requisitos de más, y luego quitarlos.</li>
+        <li>Resueltas dudas sobre Team Charter.</li>
       </ul>
     </td>
   </tr>
