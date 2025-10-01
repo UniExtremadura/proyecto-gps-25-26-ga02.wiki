@@ -64,23 +64,53 @@
 
 ### Reunión 2
 
-<table>
+<table style="width: 100%; border-collapse: collapse;">
   <tr>
-    <th>Fecha 📆</th>
-    <th>Duración ⌛</th>
-    <th>Participantes 👥</th>
-    <th>Temas tratados 📖</th>
-    <th>Errores encontrados 🛑</th>
-    <th>Objetivos propuestos 🎯</th>
-    <th>Conclusiones ✔</th>
+    <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Fecha 📆</th>
+    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;"></td>
   </tr>
   <tr>
-    <td>XX/XX/2025</td>
-    <td>XX min</td>
-    <td>Grupo GA02 Completo<br>Javier Berrocal (Profesor)</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Duración ⌛</th>
+    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;"></td>
+  </tr>
+  <tr>
+    <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Participantes 👥</th>
+    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
+      <ul style="margin: 0; padding-left: 20px;">
+        <li></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Temas tratados 📖</th>
+    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
+      <ul style="margin: 0; padding-left: 20px;">
+        <li></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Errores encontrados 🛑</th>
+    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
+      <ul style="margin: 0; padding-left: 20px;">
+        <li></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Objetivos propuestos 🎯</th>
+    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
+      <ul style="margin: 0; padding-left: 20px;">
+        <li></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Conclusiones ✔</th>
+    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
+      <ul style="margin: 0; padding-left: 20px;">
+        <li></li>
+      </ul>
+    </td>
   </tr>
 </table>
