@@ -2,16 +2,41 @@
 
 ### Reunión 1
 
-* Fecha
+* Fecha 📆
+  * 01/10/2025
+* Duración ⌛
+  * XX min
 
-* Duración
+* Participantes 👥
+  * Grupo GA02 Completo
+  * Javier Berrocal (Profesor)
 
-* Participantes
+* Temas tratados 📖
 
-* Temas tratados
+* Errores encontrados 🛑
 
-* Errores encontrados
+* Objetivos propuestos 🎯
 
-* Objetivos propuestos
+* Conclusiones ✔
 
-* Conclusiones
+
+***
+
+### Reunión 2
+
+* Fecha 📆
+  * XX/XX/2025
+* Duración ⌛
+  * XX min
+
+* Participantes 👥
+  * Grupo GA02 Completo
+  * Javier Berrocal (Profesor)
+
+* Temas tratados 📖
+
+* Errores encontrados 🛑
+
+* Objetivos propuestos 🎯
+
+* Conclusiones ✔
