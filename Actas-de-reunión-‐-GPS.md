@@ -2,7 +2,7 @@
 
 ### Reunión 1
 
-<table style="text-align: center, width: 100%; border-collapse: collapse;">
+<table style="width: 100%; border-collapse: collapse;">
   <tr>
     <th style="text-align: center; border: 1px solid #ddd; padding: 8px; background-color: #f2f2f2;">Fecha<br>📆</th>
     <th style="text-align: center; border: 1px solid #ddd; padding: 8px; background-color: #f2f2f2;">Duración<br>⌛</th>
@@ -22,7 +22,7 @@
       </ul>
     </td>
     <td style="text-align: justify; border: 1px solid #ddd; padding: 8px; vertical-align: top;">
-      <ul style="margin: 0; padding-left: 20px; text-align: center;">
+      <ul style="margin: 0; padding-left: 20px; text-align: left;">
         <li>Requisitos definidos hasta el momento.</li>
         <li>Team Charter.</li>
         <li>Proceso de desarrollo elegido: SCRUM y Kanban.</li>
@@ -30,14 +30,21 @@
       </ul>
     </td>
     <td style="text-align: justify; border: 1px solid #ddd; padding: 8px; vertical-align: top;">
-      Se medía de forma incorrecta la duración de las reuniones
+      <ul style="margin: 0; padding-left: 20px; text-align: left;">
+        <li>Se medía de forma incorrecta la duración de las reuniones.</li>
+      </ul>
     </td>
     <td style="text-align: justify; border: 1px solid #ddd; padding: 8px; vertical-align: top;">
-      User Story Mapping<br>Historias de usuario
+      <ul style="margin: 0; padding-left: 20px; text-align: left;">
+        <li>User Story Mapping.</li>
+        <li>Historias de usuario.</li>
+      </ul>
     </td>
     <td style="text-align: justify; border: 1px solid #ddd; padding: 8px; vertical-align: top;">
-      No hay problema por poner requisitos de más, y luego quitarlos<br>
-      Resueltas dudas sobre Team Charter<br>
+      <ul style="margin: 0; padding-left: 20px; text-align: left;">
+        <li>No hay problema por poner requisitos de más, y luego quitarlos.</li>
+        <li>Resueltas dudas sobre Team Charter.</li>
+      </ul>
     </td>
   </tr>
 </table>
