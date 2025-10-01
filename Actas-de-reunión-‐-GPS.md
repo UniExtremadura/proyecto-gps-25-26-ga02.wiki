@@ -67,17 +67,18 @@
 <table style="width: 100%; border-collapse: collapse;">
   <tr>
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Fecha 📆</th>
-    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;"></td>
+    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;"> XX/XX/2025 </td>
   </tr>
   <tr>
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Duración ⌛</th>
-    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;"></td>
+    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;"> XX min</td>
   </tr>
   <tr>
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Participantes 👥</th>
     <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
       <ul style="margin: 0; padding-left: 20px;">
-        <li></li>
+        <li>Grupo GA02 Completo.</li>
+        <li>Javier Berrocal (Profesor).</li>
       </ul>
     </td>
   </tr>
