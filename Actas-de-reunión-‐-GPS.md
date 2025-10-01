@@ -2,7 +2,7 @@
 
 ### Reunión 1
 
-<table style="width: 100%; border-collapse: collapse;">
+<table style="text-align: center, width: 100%; border-collapse: collapse;">
   <tr>
     <th style="text-align: center; border: 1px solid #ddd; padding: 8px; background-color: #f2f2f2;">Fecha<br>📆</th>
     <th style="text-align: center; border: 1px solid #ddd; padding: 8px; background-color: #f2f2f2;">Duración<br>⌛</th>
@@ -22,7 +22,7 @@
       </ul>
     </td>
     <td style="text-align: justify; border: 1px solid #ddd; padding: 8px; vertical-align: top;">
-      <ul style="margin: 0; padding-left: 20px; text-align: left;">
+      <ul style="margin: 0; padding-left: 20px; text-align: center;">
         <li>Requisitos definidos hasta el momento.</li>
         <li>Team Charter.</li>
         <li>Proceso de desarrollo elegido: SCRUM y Kanban.</li>
