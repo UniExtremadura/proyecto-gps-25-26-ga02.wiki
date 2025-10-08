@@ -1,17 +1,17 @@
 ## 🎯 Enfoque Metodológico
 La planificación del proyecto se ha definido de acuerdo con la metodología ágil **Scrum**, seleccionada como marco de trabajo por su capacidad de adaptación, entrega incremental y enfoque colaborativo.
 
-El desarrollo se divide en tres sprints de una semana (5 días hábiles), en los que se entregarán incrementos funcionales verificables del sistema.
+El desarrollo se divide en tres sprints de una semana (6 días hábiles), en los que se entregarán incrementos funcionales verificables del sistema.
 
 El objetivo es garantizar un flujo de trabajo constante, con revisiones frecuentes y la posibilidad de ajustar el alcance en función del progreso y la retroalimentación obtenida.
 
-## 🗓️ Estructura Temporal
+## 📅 Estructura Temporal
 
 - **⏱️ Duración total del proyecto:** 3 semanas.
-- **📅 Duración de cada sprint:** 5 días hábiles.
-- **👥 Capacidad del equipo:** Aproximadamente 125 horas por sprint (375 horas totales).
+- **📅 Duración de cada sprint:** 6 días hábiles.
+- **👥 Capacidad del equipo:** Aproximadamente 132 horas por sprint (396 horas totales).
 
-### 📊 Calendario General
+### 🗓️ Calendario General
 
 | Sprint | Periodo estimado | Objetivo principal | Entregable previsto |
 |--------|-----------------|-------------------|---------------------|
@@ -59,9 +59,9 @@ Al finalizar cada sprint se generará un informe breve de progreso con:
 
 | Sprint | Objetivo principal | Requisitos asignados | Carga estimada |
 |--------|-------------------|---------------------|---------------|
-| Sprint 1 – Módulo base | Registro, autenticación, perfiles y subida de música. | RF1, RF2, RF3, RF5, RF28, RF31, RF32 + RNF3, RNF8, RNF10 | ≈ 120 h |
-| Sprint 2 – Reproducción y comercio | Streaming, exploración, pagos y precios. | RF6, RF7, RF9, RF16, RF19, RF20, RF21 + RNF2, RNF5, RNF11, RNF12, RNF13 | ≈ 125 h |
-| Sprint 3 – Administración y mejoras | Administración, estadísticas, roles y privacidad. | RF10, RF12, RF36 + RNF1, RNF4, RNF6, RNF7, RNF16, RNF17, RNF20 | ≈ 130 h |
+| Sprint 1 – Módulo base | Registro, autenticación, perfiles y subida de música. | RF1, RF2, RF3, RF5, RF28, RF31, RF32 + RNF3, RNF8, RNF10 | ≈ 130 h |
+| Sprint 2 – Reproducción y comercio | Streaming, exploración, pagos y precios. | RF6, RF7, RF9, RF16, RF19, RF20, RF21 + RNF2, RNF5, RNF11, RNF12, RNF13 | ≈ 132 h |
+| Sprint 3 – Administración y mejoras | Administración, estadísticas, roles y privacidad. | RF10, RF12, RF36 + RNF1, RNF4, RNF6, RNF7, RNF16, RNF17, RNF20 | ≈ 134 h |
 
 ## ✅ Evaluación de la Planificación
 La planificación es viable dentro del marco temporal y de recursos establecidos.
