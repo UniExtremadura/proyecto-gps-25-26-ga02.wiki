@@ -3,7 +3,7 @@
 ## 📂 Navegación rápida
 
 - [🏠 Home](Home)
-- [📝 Actas de reunión - GPS](Actas-de-reunión---GPS)
+- [📝 Actas de reunión - GPS](https://github.com/UniExtremadura/proyecto-gps-25-26-ga02/wiki/Actas-de-reunión-‐-GPS)
 - [👥 Roles](Roles)
 
 ---
