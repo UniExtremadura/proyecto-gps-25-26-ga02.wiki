@@ -4,7 +4,7 @@
 
 - [🏠 Home](Home)
 - [📝 Actas de reunión - GPS](Actas-de-reunión-‐-GPS)
-- [📘 Introducción](Intriducción)
+- [📘 Introducción](Introducción)
 - [👥 Roles](Roles)
 
 ---
