@@ -5,6 +5,7 @@
 - [🏠 Home](Home)
 - [📝 Actas de reunión - GPS](Actas-de-reunión-‐-GPS)
 - [📘 Introducción](Introducción)
+- [⚙️ Metodologías de desarrollo](Metodologías de desarrollo)
 - [👥 Roles](Roles)
 
 ---
