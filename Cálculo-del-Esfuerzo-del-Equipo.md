@@ -22,10 +22,10 @@ Para calcular el esfuerzo, se siguen los siguientes pasos (basado en la guía de
 ## 👥 Capacidad del Equipo
 En este proyecto contamos con un equipo de 5 roles bien definidos:
 
-- 🎯 Product Owner: Jorge Regalado del Barco
-- 💻 Tech Lead: Jorge Morgado
+- 🎯 Product Owner: Jorge Regalado
+- 💻 Tech Lead: Jorge Morgado 
 - 🔧 DevOps/QA: Santiago Rodríguez-Arias
-- 📋 Scrum Master: Juan Barco Gil
+- 📋 Scrum Master: Juan Barco
 - 👨‍💻 Developer: Daniel Sánchez
 
 ## 📊 Disponibilidad del Equipo
