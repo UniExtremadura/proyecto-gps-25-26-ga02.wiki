@@ -1,6 +1,6 @@
 # Welcome to the proyecto-gps-25-26-ga02 wiki!
 
-## 📂 Navegación rápida
+## 🚗 Navegación rápida
 
 - [🏠 Home](Home)
 - [📝 Actas de reunión - GPS](Actas-de-reunión-‐-GPS)
