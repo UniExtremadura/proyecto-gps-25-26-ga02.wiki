@@ -1,5 +1,5 @@
 ## 🎯 Importancia del Cálculo de Esfuerzo
-En la planificación de proyectos software, uno de los aspectos fundamentales es conocer la **capacidad real del equipo. La capacidad se entiende como el esfuerzo efectivo en horas-hombre que los miembros del equipo pueden dedicar al desarrollo del proyecto durante un periodo de tiempo determinado (normalmente un sprint).
+En la planificación de proyectos software, uno de los aspectos fundamentales es conocer la *capacidad real* del equipo. La capacidad se entiende como el esfuerzo efectivo en horas-hombre que los miembros del equipo pueden dedicar al desarrollo del proyecto durante un periodo de tiempo determinado (normalmente un sprint).
 
 Este cálculo es esencial porque:
 
