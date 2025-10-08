@@ -1,4 +1,4 @@
-## 1. Identificación del modelo de proceso de desarrollo a seguir
+🔍 Identificación del modelo de proceso de desarrollo a seguir
 
 Para este proyecto se ha decidido utilizar un **modelo ágil**, concretamente **Scrum**, apoyado con un tablero **Kanban** para la gestión visual de tareas.
 
@@ -11,7 +11,7 @@ La elección se debe a que:
 
 ---
 
-## 2. Definición del proceso de desarrollo
+🛠️ Definición del proceso de desarrollo
 
 El proceso de desarrollo seguirá la estructura de **Scrum**:
 
