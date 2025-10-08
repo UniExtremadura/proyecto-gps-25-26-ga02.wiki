@@ -1,4 +1,21 @@
-# 📋 Definición de Requisitos
+## 🧠 Introducción
+
+Los requisitos de un sistema representan la base sobre la cual se construye todo el desarrollo del proyecto.  
+En esta fase se ha realizado un **análisis de necesidades** partiendo de la **idea del producto**, los **objetivos académicos de la asignatura** y la **interacción esperada entre los distintos tipos de usuarios**.  
+Para su identificación se han empleado diversas técnicas como:
+
+- Revisión de casos de uso de plataformas similares (por ejemplo, Bandcamp o SoundCloud).  
+- Discusiones en grupo y sesiones de *brainstorming* para determinar las funcionalidades mínimas necesarias.  
+- Clasificación de los requisitos según su **tipo (funcional o no funcional)**, **prioridad** y **dependencias**.  
+
+Esta documentación servirá como **guía de desarrollo y validación** del proyecto.  
+Durante las próximas fases, los requisitos definidos aquí permitirán:
+
+- Estructurar el **backlog de producto** y las historias de usuario.  
+- Asegurar la **coherencia del diseño** y la **planificación de los sprints**.  
+- Facilitar la **evaluación y verificación** del sistema en las etapas de prueba.  
+
+---
 
 ## 👥 Actores del sistema
 
