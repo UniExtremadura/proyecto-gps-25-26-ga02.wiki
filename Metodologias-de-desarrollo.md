@@ -1,4 +1,4 @@
-🔍 Identificación del modelo de proceso de desarrollo a seguir
+## 🔍 Identificación del modelo de proceso de desarrollo a seguir
 
 Para este proyecto se ha decidido utilizar un **modelo ágil**, concretamente **Scrum**, apoyado con un tablero **Kanban** para la gestión visual de tareas.
 
@@ -11,7 +11,7 @@ La elección se debe a que:
 
 ---
 
-🛠️ Definición del proceso de desarrollo
+## 🛠️ Definición del proceso de desarrollo
 
 El proceso de desarrollo seguirá la estructura de **Scrum**:
 
@@ -24,7 +24,7 @@ El proceso de desarrollo seguirá la estructura de **Scrum**:
 
 ---
 
-## 3. Definición de la idea o producto a desarrollar
+## 💡Definición de la idea o producto a desarrollar
 
 El producto será una **aplicación web tipo Bandcamp** que permitirá a músicos independientes compartir y vender su música, y a los usuarios descubrir, escuchar y apoyar artistas.
 
