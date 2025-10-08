@@ -147,3 +147,58 @@ La lógica de dependencias entre los requisitos puede verse como una cadena que 
 - **RF30 (Panel de observabilidad)** depende de datos de **RF28 (Transcodificación)**.  
 - **RF36 (Roles y permisos)** depende de **RF1 (Registro)**.  
 - **RF31 (Políticas de privacidad)** y **RF32 (Derechos RGPD)** están ligados a **RF11 (Gestión de cuenta)**.  
+---
+
+## 🧩 Granularidad de Requisitos
+
+En un proyecto ágil como este, los requisitos funcionales definidos (RF) se descomponen en **historias de usuario (HU)** más pequeñas y manejables. Estas historias permiten que cada sprint entregue un incremento funcional claro, medible y con valor para el usuario final.
+
+Cada HU debe cumplir con las propiedades **INVEST**:
+
+- **Independiente** (no depende directamente de otras para completarse).  
+- **Negociable** (puede ajustarse en alcance).  
+- **Valiosa** (aporta valor a un actor del sistema).  
+- **Estimable** (puede planificarse).  
+- **Small (Pequeña)** (realizable en un sprint).  
+- **Testable** (validable con criterios de aceptación).  
+
+---
+
+### 🧮 Ejemplo de descomposición de requisitos
+
+#### RF1 y RF2 – Registro e inicio de sesión
+- **HU1.1:** Como usuario quiero registrarme con mi correo y contraseña para acceder a la plataforma.  
+- **HU1.2:** Como usuario quiero poder iniciar sesión para usar mis funciones personalizadas.  
+- **HU1.3:** Como usuario quiero poder cerrar sesión para mantener mi cuenta segura.  
+- **HU1.4:** Como usuario quiero recuperar mi contraseña mediante correo electrónico para no perder acceso a mi cuenta.  
+
+#### RF5 – Subida de música
+- **HU5.1:** Como artista quiero subir una canción en formato mp3 para compartirla con mis seguidores.  
+- **HU5.2:** Como artista quiero añadir portada, título, género y año a mi canción para que los usuarios puedan identificarla.  
+- **HU5.3:** Como artista quiero subir un álbum completo con varias canciones para venderlo de forma conjunta.  
+- **HU5.4:** Como discográfica quiero asociar canciones a diferentes artistas de mi catálogo para gestionarlas en un mismo perfil.  
+
+#### RF6 – Reproducción en streaming
+- **HU6.1:** Como usuario quiero escuchar una canción completa en streaming para disfrutar de la música.  
+- **HU6.2:** Como usuario quiero escuchar una muestra (preview) de canciones de pago antes de comprarlas.  
+- **HU6.3:** Como usuario quiero pausar, adelantar o retroceder en la reproducción para tener control sobre lo que escucho.  
+
+#### RF9 y RF19 – Compras y checkout
+- **HU9.1:** Como usuario quiero añadir un álbum al carrito para poder comprarlo después.  
+- **HU9.2:** Como usuario quiero ver el precio y los impuestos aplicados en el carrito para conocer el coste real.  
+- **HU9.3:** Como usuario quiero descargar mi factura en PDF después de la compra para tener un comprobante.  
+
+#### RF10 – Estadísticas
+- **HU10.1:** Como artista quiero ver cuántas reproducciones tiene cada canción para conocer su popularidad.  
+- **HU10.2:** Como artista quiero consultar el número de ventas de mis álbumes para analizar mis ingresos.  
+- **HU10.3:** Como discográfica quiero ver estadísticas agregadas de todos mis artistas para gestionar mejor mi catálogo.  
+
+#### RF13 y RF24 – Seguimiento y notificaciones
+- **HU13.1:** Como usuario quiero seguir a un artista para recibir novedades de sus lanzamientos.  
+- **HU24.1:** Como usuario quiero recibir una notificación cuando un artista al que sigo publique un nuevo álbum.  
+- **HU24.2:** Como usuario quiero recibir confirmación de mis compras mediante correo electrónico.  
+
+#### RF15 – Comentarios y valoraciones
+- **HU15.1:** Como usuario quiero comentar en un álbum para expresar mi opinión.  
+- **HU15.2:** Como usuario quiero valorar una canción con estrellas para reflejar mi nivel de satisfacción.  
+- **HU15.3:** Como usuario quiero poder denunciar un comentario abusivo para mantener un entorno sano.  
