@@ -96,7 +96,7 @@
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Errores encontrados 🛑</th>
     <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
       <ul style="margin: 0; padding-left: 20px;">
-        <li></li>
+        <li>Pensabamos que teníamos más tiempo para el desarrollo de Project Libre</li>
       </ul>
     </td>
   </tr>
@@ -104,7 +104,7 @@
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Objetivos propuestos 🎯</th>
     <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
       <ul style="margin: 0; padding-left: 20px;">
-        <li>Pasar las dos primeras semanas a Project Libre</li>
+        <li>Pasar las dos primeras semanas de documentación a Project Libre</li>
       </ul>
     </td>
   </tr>
