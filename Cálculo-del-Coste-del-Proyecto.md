@@ -23,30 +23,30 @@ El equipo de trabajo está formado por cinco integrantes con los siguientes role
 
 | Rol / Perfil | N° de integrantes | Dedicación (h) | Tarifa estimada (€/h) | Subtotal (€) |
 |-------------|------------------|----------------|---------------------|-------------|
-| Product Owner | 1 | 30 h | 25 €/h | 750 € |
-| Scrum Master | 1 | 30 h | 25 €/h | 750 € |
-| Tech Lead / Developer senior | 1 | 80 h | 22 €/h | 1.760 € |
-| Developer | 1 | 100 h | 20 €/h | 2.000 € |
-| DevOps / QA | 1 | 60 h | 20 €/h | 1.200 € |
-| **Total estimado de esfuerzo humano** | **—** | **300 h** | **—** | **6.460 €** |
+| Product Owner | 1 | 35 h | 25 €/h | 875 € |
+| Scrum Master | 1 | 35 h | 25 €/h | 875 € |
+| Tech Lead / Developer senior | 1 | 90 h | 22 €/h | 1.980 € |
+| Developer | 1 | 110 h | 20 €/h | 2.200 € |
+| DevOps / QA | 1 | 70 h | 20 €/h | 1.400 € |
+| **Total estimado de esfuerzo humano** | **—** | **340 h** | **—** | **7.330 €** |
 
-Se reserva un **🛡️ margen del 10%** (≈ 640 €) para posibles imprevistos, tareas de documentación, pruebas adicionales o incidencias técnicas.
+Se reserva un **🛡️ margen del 10%** (≈ 580 €) para posibles imprevistos, tareas de documentación, pruebas adicionales o incidencias técnicas.
 
 ---
 
-### 💰 Coste total estimado del proyecto: ≈ 7.100 €
+### 💰 Coste total estimado del proyecto: ≈ 7.900 €
 
 ## 🗓️ Distribución del Coste por Sprint
 
 | Sprint | Duración | Carga estimada (h) | Coste aproximado (€) | Entregable principal |
 |--------|----------|-------------------|---------------------|---------------------|
-| Sprint 1 | 5 días hábiles | 120 h | 2.300 € | Módulo base (registro, autenticación, perfiles y subida). |
-| Sprint 2 | 5 días hábiles | 125 h | 2.400 € | Streaming, exploración y pasarela de pagos. |
-| Sprint 3 | 5 días hábiles | 130 h | 2.400 € | Administración, métricas y pruebas finales. |
-| **Total general** | **3 semanas** | **375 h** | **≈ 7.100 €** | **—** |
+| Sprint 1 | 5 días hábiles | 130 h | 2.600 € | Módulo base (registro, autenticación, perfiles y subida). |
+| Sprint 2 | 5 días hábiles | 132 h | 2.700 € | Streaming, exploración y pasarela de pagos. |
+| Sprint 3 | 5 días hábiles | 134 h | 2.600 € | Administración, métricas y pruebas finales. |
+| **Total general** | **3 semanas** | **396 h** | **≈ 7.900 €** | **—** |
 
 ## 📈 Análisis y Viabilidad
-El coste total estimado de ≈ 7.100 € se considera razonable y viable para un desarrollo de corta duración, con un equipo de cinco personas y un alcance funcional completo.
+El coste total estimado de ≈ 7.900 € se considera razonable y viable para un desarrollo de corta duración, con un equipo de cinco personas y un alcance funcional completo.
 
 Al tratarse de un proyecto académico, el coste no se traduce en inversión real, pero sí sirve para:
 
@@ -57,7 +57,7 @@ Al tratarse de un proyecto académico, el coste no se traduce en inversión real
 El uso de herramientas gratuitas y tecnologías de código abierto permite reducir significativamente los costes indirectos, concentrando la inversión en el **valor del trabajo técnico del equipo.**
 
 ## ✅ Conclusión
-El proyecto presenta un coste total estimado de alrededor de 7.000 €, correspondiente a 375 horas de esfuerzo distribuidas en tres sprints semanales.
+El proyecto presenta un coste total estimado de alrededor de 7.900 €, correspondiente a 396 horas de esfuerzo distribuidas en tres sprints semanales.
 
 La planificación y distribución del esfuerzo permiten optimizar el trabajo del equipo, garantizando que el producto se desarrolle dentro de los plazos y recursos previstos.
 
