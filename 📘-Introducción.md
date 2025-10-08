@@ -1,4 +1,4 @@
-# 📘 Introducción
+# 🗣️ Presentación
 
 Bienvenido al proyecto del grupo **GA02**, desarrollado en el marco de la asignatura **Gestión de Proyectos Software (501316)** del **Grado en Ingeniería Informática en Ingeniería del Software** en la **Universidad de Extremadura**.
 
