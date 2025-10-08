@@ -78,7 +78,7 @@
     <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
       <ul style="margin: 0; padding-left: 20px;">
         <li>Grupo GA02 Completo.</li>
-        <li>Javier Berrocal (Profesor).</li>
+        <li>Javier Romero (Profesor).</li>
       </ul>
     </td>
   </tr>
