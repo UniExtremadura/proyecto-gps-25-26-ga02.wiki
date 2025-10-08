@@ -15,8 +15,8 @@ El grupo **GA02** está formado por cinco integrantes, quienes han trabajado con
 | Jorge Regalado del Barco | Product Owner | [jregaladcv@alumnos.unex.es](mailto:%6a%72%65%67%61l%61%64%63v@%61l%75%6d%6eos.u%6e%65x%2e%65s) | 
 | Santiago Rodríguez-Arias Martínez-Berná | DevOps/QA | [srodrigukry@alumnos.unex.es](mailto:sro%64%72%69%67%75%6b%72y@%61l%75mn%6f%73%2e%75%6e%65%78%2e%65%73) |
 | Daniel Sánchez Parra | Developer | [dsanchezfe@alumnos.unex.es](mailto:%64%73%61%6e%63%68e%7af%65@a%6cu%6d%6eo%73%2e%75n%65%78%2e%65s) |
+Para más información, puedes acceder al apartado [Roles](https://github.com/UniExtremadura/proyecto-gps-25-26-ga02/wiki/Roles)
 
-Para más información, puedes acceder a [Roles](https://github.com/UniExtremadura/proyecto-gps-25-26-ga02/wiki/Roles)
 ---
 
 Este wiki recoge toda la documentación relacionada con el trabajo: desde las **actas de reunión** y la **distribución de roles**, hasta la **planificación del proyecto** y los **informes de progreso**.
