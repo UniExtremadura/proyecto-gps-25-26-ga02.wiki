@@ -130,7 +130,7 @@
   </tr>
   <tr>
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Duración ⌛</th>
-    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;"> XX min</td>
+    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;"> 15 min</td>
   </tr>
   <tr>
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Participantes 👥</th>
@@ -145,7 +145,9 @@
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Temas tratados 📖</th>
     <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
       <ul style="margin: 0; padding-left: 20px;">
-        <li></li>
+        <li> Entregables Trabajo 1. </li>
+        <li> Modificación Project Libre. </li>
+        <li> Re entrega Trabajo 1. </li>
       </ul>
     </td>
   </tr>
@@ -153,7 +155,9 @@
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Errores encontrados 🛑</th>
     <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
       <ul style="margin: 0; padding-left: 20px;">
-        <li></li>
+        <li> Mala interpretación del enunciado. </li>
+        <li> Entrega incorrecta del Trabajo 1. </li>
+        <li> Recursos sobrecargados. </li>
       </ul>
     </td>
   </tr>
@@ -161,7 +165,8 @@
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Objetivos propuestos 🎯</th>
     <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
       <ul style="margin: 0; padding-left: 20px;">
-        <li></li>
+        <li> Volver a entregar el Trabajo 1. </li>
+        <li> Desarrollar correctamente las 3 versiones del Project Libre. </li>
       </ul>
     </td>
   </tr>
@@ -169,7 +174,7 @@
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Conclusiones ✔</th>
     <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
       <ul style="margin: 0; padding-left: 20px;">
-        <li></li>
+        <li> WIP </li>
       </ul>
     </td>
   </tr>
