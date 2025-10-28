@@ -94,8 +94,9 @@ La siguiente tabla muestra la correspondencia entre los miembros y sus identific
 | **Jorge Regalado**           | JB         | 🟠 Naranja      
 | **Daniel Sánchez**           | DP         | 🟣 Morado      
 
-Para cada uno de los sprints, definimos al inicio y al final un conjunto de tareas generales de gestión de sprint.
+Sprints
 ---
+Para cada uno de los sprints, definimos al inicio y al final un conjunto de tareas generales de gestión de sprint.
 
 ### 🌀 Sprint 1: MVP Funcional
 **Código:** [SP1]  
