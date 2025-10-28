@@ -117,3 +117,23 @@ Añadir funcionalidades que no forman parte de la base funcional del sistema, pe
  
 **Tareas:** 
 <img alt="image" src="https://github.com/user-attachments/assets/68d5ac03-63f5-440e-9887-b1384d4bc21e" />
+
+
+## 🕒 Cronograma
+
+El **cronograma** es una herramienta de planificación que permite representar de manera visual y ordenada la distribución temporal de las actividades del proyecto.  
+Su principal objetivo es facilitar el seguimiento del progreso, asegurando que las tareas se desarrollen dentro de los plazos establecidos y en el orden adecuado según sus dependencias.
+
+En este proyecto, el cronograma se ha utilizado para coordinar los diferentes **sprints**, asignando fechas específicas a cada conjunto de tareas.  
+Gracias a esta estructura, el equipo puede:
+- Visualizar el avance de cada fase del desarrollo.  
+- Identificar posibles retrasos o cuellos de botella.  
+- Mantener una visión global del estado del proyecto en cualquier momento.  
+- Verificar que las entregas cumplan con los objetivos marcados en la planificación inicial.
+
+El cronograma, además, actúa como una guía de referencia durante las reuniones de seguimiento y revisión, ayudando a priorizar tareas y distribuir la carga de trabajo de forma equilibrada entre los miembros del equipo.
+
+El cronograma resultante de la distribución de las tareas dadas se muestra tal que:
+<img alt="ga02_gps25_2025-10-28_08 58pm" src="https://github.com/user-attachments/assets/ab5cdab8-bb48-4a20-9c87-2ebbe75c9ad0" />
+
+
