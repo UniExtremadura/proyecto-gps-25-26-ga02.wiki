@@ -94,9 +94,10 @@ La siguiente tabla muestra la correspondencia entre los miembros y sus identific
 | **Jorge Regalado**           | JB         | 🟠 Naranja      
 | **Daniel Sánchez**           | DP         | 🟣 Morado      
 
-Sprints
+🔁 Sprints
 ---
 Para cada uno de los sprints, definimos al inicio y al final un conjunto de tareas generales de gestión de sprint.
+Para cada inicio del sprint se realizan las tareas Sprint Grooming y Sprint Planning, mientras que al final de cada uno se realizan los Sprint Review y Sprint Retrospective. Estas tareas las realizará el Scrum Master de nuestro equipo, Juan Barco, aunque como con el resto de tareas, el resto de miembros pueden llevarlas a cabo. 
 
 ### 🌀 Sprint 1: MVP Funcional
 **Código:** [SP1]  
