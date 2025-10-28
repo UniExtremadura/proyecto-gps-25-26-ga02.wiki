@@ -103,7 +103,7 @@ Construir la base del sistema (registro, inicio de sesión, perfiles, subida de 
 Añadir funcionalidades de monetización, de exploración y para ver el engagement.
 
 **Tareas:** 
-<img width="1620" height="396" alt="image" src="https://github.com/user-attachments/assets/84adf3d1-3835-4427-943d-dc8207d46353" />
+<img alt="image" src="https://github.com/user-attachments/assets/84adf3d1-3835-4427-943d-dc8207d46353" />
 
 ---
 
