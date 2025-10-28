@@ -108,7 +108,7 @@ Para cada inicio del sprint se realizan las tareas Sprint Grooming y Sprint Plan
 Construir la base del sistema (registro, inicio de sesión, perfiles, subida de música, etc.).
 
 **Historias de usuario:**  
-<img alt="image" src="https://github.com/user-attachments/assets/8c840966-f8c0-45c1-bbbe-9619aa6642dc" />
+<img alt="image" src="https://github.com/user-attachments/assets/4a49894f-1ade-4e00-80c0-fffa7179b76a" />
 
 ---
 
@@ -121,7 +121,7 @@ Construir la base del sistema (registro, inicio de sesión, perfiles, subida de 
 Añadir funcionalidades de monetización, de exploración y para ver el engagement.
 
 **Historias de usuario:** 
-<img alt="image" src="https://github.com/user-attachments/assets/c9a195ed-0908-4b89-85e4-6702d19a15a8" />
+<img alt="image" src="https://github.com/user-attachments/assets/b9fa4c6d-69b1-4eea-85bf-898de9dfae7a" />
 
 ---
 
@@ -134,7 +134,7 @@ Añadir funcionalidades de monetización, de exploración y para ver el engageme
 Añadir funcionalidades que no forman parte de la base funcional del sistema, pero que completan y refinan su comportamiento.
  
 **Historias de usuario:**  
-<img alt="image" src="https://github.com/user-attachments/assets/39be15d9-21cd-4743-a904-dd5ad4212ee8" />
+<img alt="image" src="https://github.com/user-attachments/assets/381854f1-4ffd-4c01-b556-267c561bdf20" />
 
 
 ## 🕒 Cronograma
