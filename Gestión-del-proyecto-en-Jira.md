@@ -21,7 +21,9 @@ Cada sprint incluye su propio conjunto de **Tareas Épicas** y **Historias de Us
 ## Historias de Usuario y Tareas Épicas
 
 A continuación, se presenta la relación entre las **Tareas Épicas** definidas en el proyecto y las **Historias de Usuario** asociadas a cada una.  
-Cada historia representa una funcionalidad específica que contribuye al cumplimiento de los objetivos del sistema, tanto para usuarios como para artistas y discográficas. Cada una de estas historias de usuario, cuentan con sus respectivas tareas asignadas, divididas con las etiquetas "Frontend" y "Backend"
+Cada historia representa una funcionalidad específica que contribuye al cumplimiento de los objetivos del sistema, tanto para usuarios como para artistas y discográficas. 
+
+Cada una de estas historias de usuario, cuentan con sus respectivas subtareas asignadas, divididas con las etiquetas "Frontend" y "Backend". Cabe destacar que a pesar de no utilizar una metodología UP (Unified Process), se han utilizado elementos de tipo "subtarea" para la representación en JIRA, para indicar las tareas asociadas a cada una de las historias de usuario, aportando una jerarquía para facilitar su comprensión.
 
 ---
 
