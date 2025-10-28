@@ -94,45 +94,45 @@ La siguiente tabla muestra la correspondencia entre los miembros y sus identific
 | **Jorge Regalado**           | JB         | 🟠 Naranja      
 | **Daniel Sánchez**           | DP         | 🟣 Morado      
 
-
+Para cada uno de los sprints, definimos al inicio y al final un conjunto de tareas generales de gestión de sprint.
 ---
 
 ### 🌀 Sprint 1: MVP Funcional
 **Código:** [SP1]  
 **Duración:** Del 29 de octubre al 4 de noviembre  
-**Número de actividades:** 12  
+**Número de actividades:** 15  
 
 **Descripción:**  
 Construir la base del sistema (registro, inicio de sesión, perfiles, subida de música, etc.).
 
 **Historias de usuario:**  
-<img alt="image" src="https://github.com/user-attachments/assets/3f8339b3-864c-44f5-adfa-0a4f3bd7afe4" />
+<img alt="image" src="https://github.com/user-attachments/assets/8c840966-f8c0-45c1-bbbe-9619aa6642dc" />
 
 ---
 
 ### 💰 Sprint 2: Monetización y Engagement
 **Código:** [SP2]  
 **Duración:** Del 5 al 11 de noviembre  
-**Número de actividades:** 13  
+**Número de actividades:** 12  
 
 **Descripción:**  
 Añadir funcionalidades de monetización, de exploración y para ver el engagement.
 
 **Historias de usuario:** 
-<img alt="image" src="https://github.com/user-attachments/assets/84adf3d1-3835-4427-943d-dc8207d46353" />
+<img alt="image" src="https://github.com/user-attachments/assets/c9a195ed-0908-4b89-85e4-6702d19a15a8" />
 
 ---
 
 ### 🚀 Sprint 3: Escalado y Pulido
 **Código:** [SP3]  
 **Duración:** Del 12 al 18 de noviembre  
-**Número de actividades:** 4  
+**Número de actividades:** 8 
 
 **Descripción:**  
 Añadir funcionalidades que no forman parte de la base funcional del sistema, pero que completan y refinan su comportamiento.
  
 **Historias de usuario:**  
-<img alt="image" src="https://github.com/user-attachments/assets/68d5ac03-63f5-440e-9887-b1384d4bc21e" />
+<img alt="image" src="https://github.com/user-attachments/assets/39be15d9-21cd-4743-a904-dd5ad4212ee8" />
 
 
 ## 🕒 Cronograma
