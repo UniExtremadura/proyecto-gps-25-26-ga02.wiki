@@ -74,3 +74,46 @@ Cada historia representa una funcionalidad específica que contribuye al cumplim
 - Como usuario quiero valorar una canción con estrellas para reflejar mi nivel de satisfacción.  
 - Como usuario quiero poder denunciar un comentario abusivo para mantener un entorno sano.  
 
+## 🗂️ Gestión de Sprints
+
+La planificación del desarrollo se ha dividido en tres sprints principales, cada uno enfocado en un conjunto concreto de funcionalidades del sistema.  
+A continuación, se detallan los sprints con sus fechas, objetivos y tareas incluidas.
+
+---
+
+### 🌀 Sprint 1: MVP Funcional
+**Código:** [SP1]  
+**Duración:** Del 29 de octubre al 4 de noviembre  
+**Número de actividades:** 12  
+
+**Descripción:**  
+Construir la base del sistema (registro, inicio de sesión, perfiles, subida de música, etc.).
+
+**Tareas:** 
+<img width="1614" height="514" alt="image" src="https://github.com/user-attachments/assets/3f8339b3-864c-44f5-adfa-0a4f3bd7afe4" />
+
+---
+
+### 💰 Sprint 2: Monetización y Engagement
+**Código:** [SP2]  
+**Duración:** Del 5 al 11 de noviembre  
+**Número de actividades:** 13  
+
+**Descripción:**  
+Añadir funcionalidades de monetización, de exploración y para ver el engagement.
+
+**Tareas:** 
+<img width="1620" height="396" alt="image" src="https://github.com/user-attachments/assets/84adf3d1-3835-4427-943d-dc8207d46353" />
+
+---
+
+### 🚀 Sprint 3: Escalado y Pulido
+**Código:** [SP3]  
+**Duración:** Del 12 al 18 de noviembre  
+**Número de actividades:** 4  
+
+**Descripción:**  
+Añadir funcionalidades que no forman parte de la base funcional del sistema, pero que completan y refinan su comportamiento.
+ 
+**Tareas:** 
+<img width="1615" height="239" alt="image" src="https://github.com/user-attachments/assets/68d5ac03-63f5-440e-9887-b1384d4bc21e" />
