@@ -12,7 +12,7 @@
 - [💰 Cálculo del Coste del Proyecto](Cálculo-del-Coste-del-Proyecto)
 - [📅 Definición de la Planificación](Definición-de-la-Planificación)
 - [📊 Estimación del Proyecto](Estimación-del-Proyecto)
-- [🚀 Organización a través de Jira](Organización-a-través-de-Jira)
+- [🚀 Gestión del proyecto en Jira](Gestión-del-proyecto-en-Jira)
 
 ---
 
