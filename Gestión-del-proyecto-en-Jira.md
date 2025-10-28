@@ -105,7 +105,7 @@ La siguiente tabla muestra la correspondencia entre los miembros y sus identific
 **Descripción:**  
 Construir la base del sistema (registro, inicio de sesión, perfiles, subida de música, etc.).
 
-**Tareas:** 
+**Historias de usuario:**  
 <img alt="image" src="https://github.com/user-attachments/assets/3f8339b3-864c-44f5-adfa-0a4f3bd7afe4" />
 
 ---
@@ -118,7 +118,7 @@ Construir la base del sistema (registro, inicio de sesión, perfiles, subida de 
 **Descripción:**  
 Añadir funcionalidades de monetización, de exploración y para ver el engagement.
 
-**Tareas:** 
+**Historias de usuario:** 
 <img alt="image" src="https://github.com/user-attachments/assets/84adf3d1-3835-4427-943d-dc8207d46353" />
 
 ---
@@ -131,7 +131,7 @@ Añadir funcionalidades de monetización, de exploración y para ver el engageme
 **Descripción:**  
 Añadir funcionalidades que no forman parte de la base funcional del sistema, pero que completan y refinan su comportamiento.
  
-**Tareas:** 
+**Historias de usuario:**  
 <img alt="image" src="https://github.com/user-attachments/assets/68d5ac03-63f5-440e-9887-b1384d4bc21e" />
 
 
