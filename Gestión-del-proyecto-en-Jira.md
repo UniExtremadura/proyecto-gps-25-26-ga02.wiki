@@ -90,7 +90,7 @@ A continuación, se detallan los sprints con sus fechas, objetivos y tareas incl
 Construir la base del sistema (registro, inicio de sesión, perfiles, subida de música, etc.).
 
 **Tareas:** 
-<img width="1614" height="514" alt="image" src="https://github.com/user-attachments/assets/3f8339b3-864c-44f5-adfa-0a4f3bd7afe4" />
+<img alt="image" src="https://github.com/user-attachments/assets/3f8339b3-864c-44f5-adfa-0a4f3bd7afe4" />
 
 ---
 
@@ -116,4 +116,4 @@ Añadir funcionalidades de monetización, de exploración y para ver el engageme
 Añadir funcionalidades que no forman parte de la base funcional del sistema, pero que completan y refinan su comportamiento.
  
 **Tareas:** 
-<img width="1615" height="239" alt="image" src="https://github.com/user-attachments/assets/68d5ac03-63f5-440e-9887-b1384d4bc21e" />
+<img alt="image" src="https://github.com/user-attachments/assets/68d5ac03-63f5-440e-9887-b1384d4bc21e" />
