@@ -17,3 +17,60 @@ Esta estructura posibilita trabajar de forma ágil, priorizando la entrega conti
 Cada sprint incluye su propio conjunto de **Tareas Épicas** y **Historias de Usuario**. Antes de crear una nueva Tarea Épica, se revisa el listado existente para evitar duplicidades y garantizar la coherencia entre las distintas funcionalidades del sistema. De igual forma, las Historias de Usuario se asocian a su **Sprint** y **Tarea Épica** correspondiente, manteniendo la relación entre objetivos generales y acciones específicas.  
 
 ---
+
+## Historias de Usuario y Tareas Épicas
+
+A continuación, se presenta la relación entre las **Tareas Épicas** definidas en el proyecto y las **Historias de Usuario** asociadas a cada una.  
+Cada historia representa una funcionalidad específica que contribuye al cumplimiento de los objetivos del sistema, tanto para usuarios como para artistas y discográficas.
+
+---
+
+### 🎫 Épica: Registro e Inicio de Sesión
+- Como usuario quiero registrarme con mi correo y contraseña para acceder a la plataforma.  
+- Como usuario quiero poder iniciar sesión para usar mis funciones personalizadas.  
+- Como usuario quiero poder cerrar sesión para mantener mi cuenta segura.  
+- Como usuario quiero recuperar mi contraseña mediante correo electrónico para no perder acceso a mi cuenta.  
+
+---
+
+### 🎵 Épica: Subida de Música
+- Como artista quiero subir una canción en formato MP3 para compartirla con mis seguidores.  
+- Como artista quiero añadir portada, título, género y año a mi canción para que los usuarios puedan identificarla fácilmente.  
+- Como artista quiero subir un álbum completo con varias canciones para venderlo de forma conjunta.  
+- Como discográfica quiero asociar canciones a diferentes artistas de mi catálogo para gestionarlas desde un mismo perfil.  
+
+---
+
+### 🎧 Épica: Reproducción en Streaming
+- Como usuario quiero escuchar una canción completa en streaming para disfrutar de la música.  
+- Como usuario quiero escuchar una muestra (preview) de canciones de pago antes de comprarlas.  
+- Como usuario quiero pausar, adelantar o retroceder en la reproducción para tener control sobre lo que escucho.  
+
+---
+
+### 💳 Épica: Compras y Checkout
+- Como usuario quiero añadir un álbum al carrito para poder comprarlo después.  
+- Como usuario quiero ver el precio y los impuestos aplicados en el carrito para conocer el coste real.  
+- Como usuario quiero descargar mi factura en PDF después de la compra para tener un comprobante.  
+
+---
+
+### 📊 Épica: Estadísticas
+- Como artista quiero ver cuántas reproducciones tiene cada canción para conocer su popularidad.  
+- Como artista quiero consultar el número de ventas de mis álbumes para analizar mis ingresos.  
+- Como discográfica quiero ver estadísticas agregadas de todos mis artistas para gestionar mejor mi catálogo.  
+
+---
+
+### 🔔 Épica: Seguimiento y Notificaciones
+- Como usuario quiero seguir a un artista para recibir novedades de sus lanzamientos.  
+- Como usuario quiero recibir una notificación cuando un artista al que sigo publique un nuevo álbum.  
+- Como usuario quiero recibir confirmación de mis compras mediante correo electrónico.  
+
+---
+
+### 💬 Épica: Comentarios y Valoraciones
+- Como usuario quiero comentar en un álbum para expresar mi opinión.  
+- Como usuario quiero valorar una canción con estrellas para reflejar mi nivel de satisfacción.  
+- Como usuario quiero poder denunciar un comentario abusivo para mantener un entorno sano.  
+
