@@ -21,7 +21,7 @@ Cada sprint incluye su propio conjunto de **Tareas Épicas** y **Historias de Us
 ## Historias de Usuario y Tareas Épicas
 
 A continuación, se presenta la relación entre las **Tareas Épicas** definidas en el proyecto y las **Historias de Usuario** asociadas a cada una.  
-Cada historia representa una funcionalidad específica que contribuye al cumplimiento de los objetivos del sistema, tanto para usuarios como para artistas y discográficas.
+Cada historia representa una funcionalidad específica que contribuye al cumplimiento de los objetivos del sistema, tanto para usuarios como para artistas y discográficas. Cada una de estas historias de usuario, cuentan con sus respectivas tareas asignadas, divididas con las etiquetas "Frontend" y "Backend"
 
 ---
 
@@ -78,6 +78,20 @@ Cada historia representa una funcionalidad específica que contribuye al cumplim
 
 La planificación del desarrollo se ha dividido en tres sprints principales, cada uno enfocado en un conjunto concreto de funcionalidades del sistema.  
 A continuación, se detallan los sprints con sus fechas, objetivos y tareas incluidas.
+
+### 👥 Identificación de Miembros en Jira
+
+Para facilitar la lectura y el seguimiento de las tareas dentro de Jira, cada miembro del equipo está representado mediante un icono con sus iniciales y un color distintivo.  
+La siguiente tabla muestra la correspondencia entre los miembros y sus identificadores visuales en el tablero de trabajo.
+
+| Nombre completo            | Iniciales | Color del icono |
+|----------------------------|------------|------------------|
+| **Santiago Rodríguez-Arias** | SR         | 🟣 Morado        
+| **Jorge Morgado**            | JG         | 🟡 Amarillo      
+| **Juan Barco**               | JG         | 🟢 Verde         
+| **Jorge Regalado**           | JB         | 🟠 Naranja      
+| **Daniel Sánchez**           | DP         | 🟣 Morado      
+
 
 ---
 
