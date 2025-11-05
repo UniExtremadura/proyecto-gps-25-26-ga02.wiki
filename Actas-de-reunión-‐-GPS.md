@@ -174,7 +174,70 @@
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Conclusiones ✔</th>
     <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
       <ul style="margin: 0; padding-left: 20px;">
-        <li> WIP </li>
+        <li> Mejorar la planificación de tareas. </li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+***
+
+### Reunión 4
+
+<table style="width: 100%; border-collapse: collapse;">
+  <tr>
+    <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Fecha 📆</th>
+    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;"> 05/11/2025 </td>
+  </tr>
+  <tr>
+    <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Duración ⌛</th>
+    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;"> 15 min</td>
+  </tr>
+  <tr>
+    <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Participantes 👥</th>
+    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
+      <ul style="margin: 0; padding-left: 20px;">
+        <li>Grupo GA02 Completo.</li>
+        <li>Javier Romero (Profesor).</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Temas tratados 📖</th>
+    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
+      <ul style="margin: 0; padding-left: 20px;">
+        <li> Modificación de ProjectLibre en base a los sprints de Jira. </li>
+        <li> Vinculación Jira-GitHub. </li>
+        <li> SmartCommits con BitBucket. </li>
+        <li> SmartCommits con GitHub. </li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Errores encontrados 🛑</th>
+    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
+      <ul style="margin: 0; padding-left: 20px;">
+        <li> Ningún error aparente. </li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Objetivos propuestos 🎯</th>
+    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
+      <ul style="margin: 0; padding-left: 20px;">
+        <li> Mejor uso de los SmartCommits. </li>
+        <li> Desarrollo exitoso del Sprint 2. </li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Conclusiones ✔</th>
+    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
+      <ul style="margin: 0; padding-left: 20px;">
+        <li> No hace falta actualizar ProjectLibre con los cambios en los sprints. </li>
+        <li> La vinculación Jira-GitHub es correcta. </li>
+        <li> Los SmartCommits se hacen con GitHub, no con BitBucket. </li>
+        <li> Jira detecta correctamente los commits de GitHub. </li>
       </ul>
     </td>
   </tr>
