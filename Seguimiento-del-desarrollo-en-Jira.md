@@ -57,7 +57,7 @@ Por esta razón, se decidió en la *Sprint Retrospective* recolocar las activida
 
 Pasando al segundo sprint, obtenemos este informe:
 
-<img width="1601" height="532" alt="image" src="https://github.com/user-attachments/assets/aec4a144-e741-47ba-8ad9-3f3d726f9cd6" />
+<img width="1200" height="399" alt="image" src="https://github.com/user-attachments/assets/aec4a144-e741-47ba-8ad9-3f3d726f9cd6" />
 
 De nuevo, se cometieron los mismos errores y la implementación se quedó muy corta respecto a lo esperado en este segundo sprint. La gráfica generada es prácticamente idéntica a la del primer sprint.
 
@@ -65,7 +65,7 @@ De nuevo, se cometieron los mismos errores y la implementación se quedó muy co
 
 Por último, respecto al tercer sprint, tenemos el siguiente informe de trabajo realizado:
 
-<img width="1592" height="528" alt="image" src="https://github.com/user-attachments/assets/cef7e327-724a-4292-bf44-38ffbd5a30ea" />
+<img width="1194" height="396" alt="image" src="https://github.com/user-attachments/assets/cef7e327-724a-4292-bf44-38ffbd5a30ea" />
 
 A lo largo de este sprint se pueden observar dos cosas:
 
