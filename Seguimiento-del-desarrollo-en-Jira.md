@@ -88,7 +88,9 @@ Podemos concluir que el progreso de esta parte del proyecto se encuentra en **un
 
 ## Problemas Encontrados
 
-*(Aquí puedes detallar los principales problemas técnicos, de coordinación o de planificación que afectaron la velocidad del equipo)*
+* Al principio del desarrollo, uso incorrecto de *merge*, no se usaba la opción `--no-ff`.
+* Acumulación excesiva del trabajo de otros sprints.
+* Falta de comentarios y registro de tiempo de las tareas en las fases más tempranas del desarrollo.
 
 ## Conclusiones
 
