@@ -82,6 +82,8 @@ El diagrama de flujo acumulado es tal que así:
 <img width="1138" height="330" alt="image" src="https://github.com/user-attachments/assets/0199ef65-4ce2-4fd1-bcf0-351f21fe8978" />
 
 
+Podemos concluir que el progreso de esta parte del proyecto se encuentra en **un 50% aproximadamente**.
+
 ---
 
 ## Problemas Encontrados
@@ -90,4 +92,6 @@ El diagrama de flujo acumulado es tal que así:
 
 ## Conclusiones
 
-*(En este espacio puedes resumir las lecciones aprendidas a lo largo del proyecto, la eficacia del uso de Jira, y cómo la metodología Scrum ayudó o podría mejorarse en futuros proyectos)*
+El análisis del desarrollo de este proyecto nos muestra una evolución positiva del equipo a través de los tres sprints. Si bien es cierto que en los dos primeros sprints tuvimos dificultades para mantener el ritmo de trabajo como habíamos planificado, en el tercero se demostró una mejora, reflejando un aprendizaje. La redistribución de tareas y la prorrogación del plazo también afectaron a cómo se desarrolló la implementación.
+
+La integración de Github con Jira resultó ser mucho más útil de lo esperado, permitiendo un seguimiento sencillo y aportando gran trazabilidad mediante Smart Commits y una estructura de ramas clara. Las tareas destinadas a la metodología ágil seguida, concretamente las retrospectivas, nos permitieron ajustar la carga de trabajo y la forma de desarrollar.
