@@ -24,7 +24,12 @@ Con ella, podemos visualizar:
 *   Las ramas destinadas a cada historia de usuario.
 *   Las mejoras de calidad de vida que proporciona el uso de **Smart Commits**, permitiendo registrar el tiempo dedicado a cada tarea junto a un comentario de forma orgánica durante la implementación técnica.
 
-![Vista de la pestaña de Desarrollo en Jira](http://ruta/a/tu/captura-desarrollo-jira.png)
+<img width="411" height="174" alt="image" src="https://github.com/user-attachments/assets/d45d97fd-fd3e-4e19-94c4-bbc3e59b9224" />
+
+<img width="952" height="469" alt="image" src="https://github.com/user-attachments/assets/4384311e-719a-40d5-a353-6085f9062239" />
+
+<img width="460" height="227" alt="image" src="https://github.com/user-attachments/assets/54a8b9f9-3e6e-4bb9-bd41-999a3c4f350a" />
+
 
 #### Estrategia de Ramas y *Commits*
 
