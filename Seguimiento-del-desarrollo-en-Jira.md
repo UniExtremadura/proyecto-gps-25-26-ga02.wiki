@@ -1,6 +1,6 @@
 Conforme se ha ido desarrollando el proyecto de la asignatura ASEE, se ha utilizado Jira para dos propósitos principales:
 
-*   **[Gestión del proyecto en Jira](Gestión-del-proyecto-en-Jira)**.
+*   **[Gestión del Proyecto](Gestión-del-proyecto-en-Jira)**.
 *   **Seguimiento del Desarrollo**.
 
 En este apartado nos centraremos en el **seguimiento del desarrollo**. Para ello, vamos a estructurar esta página en 3 partes, una para cada sprint.
