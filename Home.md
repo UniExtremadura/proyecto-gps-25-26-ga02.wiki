@@ -1,3 +1,12 @@
+¡Bienvenido!
+---
+Esta es la wiki del grupo **GA02** de las asignaturas **ASEE** y **GPS** de la Universidad de Extremadura, concretamente del año académico **2025/2026**.
+
+Aquí se podrá consultar toda la información al respecto, tanto actas de reunión, decisiones de desarrollo e incluso los repositorios donde
+se desarrolla la aplicación (WIP).
+
+A continuación se muestran los enlaces para la **navegación rápida** por la wiki.
+
 ## 🚗 Navegación rápida
 
 - [🏠 Home](Home)
@@ -13,7 +22,3 @@
 - [📅 Definición de la Planificación](Definición-de-la-Planificación)
 - [📊 Estimación del Proyecto](Estimación-del-Proyecto)
 - [🚀 Gestión del proyecto en Jira](Gestión-del-proyecto-en-Jira)
-
----
-
-¡Bienvenido al wiki del proyecto! Usa los enlaces de arriba para moverte entre las secciones.
