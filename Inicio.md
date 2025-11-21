@@ -6,7 +6,9 @@ Esta wiki recoge toda la documentación relacionada con el trabajo: desde las **
 
 Cuando la aplicación haya terminado su desarrollo, también se incluirán los enlaces a los repositorios correspondientes.
 
-A continuación se muestran los enlaces para la **navegación rápida** por la wiki.
+Para más información, recomendamos seguir con esta página -> [Introducción](Introducción)
+
+Si quieres acceder a un apartado en concreto, a continuación se muestran los enlaces para la **navegación rápida** por la wiki.
 
 ## 🚗 Navegación rápida
 
