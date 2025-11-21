@@ -25,3 +25,4 @@ Si quieres acceder a un apartado en concreto, a continuación se muestran los en
 - [📅 Definición de la Planificación](Definición-de-la-Planificación)
 - [📊 Estimación del Proyecto](Estimación-del-Proyecto)
 - [🚀 Gestión del proyecto en Jira](Gestión-del-proyecto-en-Jira)
+- [🧩 Seguimiento del desarrollo del proyecto en Jira]
