@@ -25,9 +25,9 @@ Con ella, podemos visualizar:
 *   Las mejoras de calidad de vida que proporciona el uso de **Smart Commits**, permitiendo registrar el tiempo dedicado a cada tarea junto a un comentario de forma orgánica durante la implementación técnica.
 
 <img width="411" height="174" alt="image" src="https://github.com/user-attachments/assets/d45d97fd-fd3e-4e19-94c4-bbc3e59b9224" />
-
-<img width="952" height="469" alt="image" src="https://github.com/user-attachments/assets/4384311e-719a-40d5-a353-6085f9062239" />
-
+<br></br>
+<img width="476" alt="image" src="https://github.com/user-attachments/assets/4384311e-719a-40d5-a353-6085f9062239" />
+<br></br>
 <img width="460" height="227" alt="image" src="https://github.com/user-attachments/assets/54a8b9f9-3e6e-4bb9-bd41-999a3c4f350a" />
 
 
@@ -35,7 +35,7 @@ Con ella, podemos visualizar:
 
 Por otro lado, las ramas de los repositorios siguen una nomenclatura específica y tienen un aspecto similar al siguiente:
 
-![Vista de las ramas en el repositorio](http://ruta/a/tu/captura-ramas.png)
+<img width="396" height="242" alt="image" src="https://github.com/user-attachments/assets/23d17570-49ac-45a5-b75b-ccbb6de4fe57" />
 
 Como se puede observar, se ha utilizado la estrategia de un *commit* por tarea y la opción `--no-ff` (no *fast-forwarding*) para los *merges*. Esto permite una vista en árbol del desarrollo, mucho más clara y comprensible.
 
