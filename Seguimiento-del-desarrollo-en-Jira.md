@@ -76,6 +76,12 @@ En vistas de una fecha límite de entrega de la aplicación muy temprana, en la 
 
 Debido a esta decisión, el desarrollo no se considera como fallido a fecha de redacción de este informe.
 
+## Informe de flujo acumulado
+El diagrama de flujo acumulado es tal que así:
+
+<img width="1626" height="472" alt="image" src="https://github.com/user-attachments/assets/0199ef65-4ce2-4fd1-bcf0-351f21fe8978" />
+
+
 ---
 
 ## Problemas Encontrados
