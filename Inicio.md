@@ -2,8 +2,9 @@
 ---
 Esta es la wiki del grupo **GA02** de las asignaturas **ASEE** y **GPS** de la Universidad de Extremadura, concretamente del año académico **2025/2026**.
 
-Aquí se podrá consultar toda la información al respecto, tanto actas de reunión, decisiones de desarrollo e incluso los repositorios donde
-se desarrolla la aplicación (WIP).
+Esta wiki recoge toda la documentación relacionada con el trabajo: desde las **actas de reunión** y la **distribución de roles**, hasta la **planificación del proyecto** y los **informes de progreso**.
+
+Cuando la aplicación haya terminado su desarrollo, también se incluirán los enlaces a los repositorios correspondientes.
 
 A continuación se muestran los enlaces para la **navegación rápida** por la wiki.
 
