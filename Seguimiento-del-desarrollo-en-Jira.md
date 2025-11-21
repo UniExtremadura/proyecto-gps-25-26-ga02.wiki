@@ -1,5 +1,3 @@
-# Seguimiento del Desarrollo en Jira
-
 Conforme se ha ido desarrollando el proyecto de la asignatura ASEE, se ha utilizado Jira para dos propósitos principales:
 
 *   **[Gestión del proyecto en Jira](Gestión-del-proyecto-en-Jira)**.
