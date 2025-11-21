@@ -79,7 +79,7 @@ Debido a esta decisión, el desarrollo no se considera como fallido a fecha de r
 ## Informe de flujo acumulado
 El diagrama de flujo acumulado es tal que así:
 
-<img width="1626" height="472" alt="image" src="https://github.com/user-attachments/assets/0199ef65-4ce2-4fd1-bcf0-351f21fe8978" />
+<img width="1138" height="330" alt="image" src="https://github.com/user-attachments/assets/0199ef65-4ce2-4fd1-bcf0-351f21fe8978" />
 
 
 ---
