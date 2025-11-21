@@ -245,23 +245,23 @@
 
 ***
 
-### Reunión XX
+### Reunión 5
 
 <table style="width: 100%; border-collapse: collapse;">
   <tr>
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Fecha 📆</th>
-    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;"> XX/XX/2025 </td>
+    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;"> 19/11/2025 </td>
   </tr>
   <tr>
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Duración ⌛</th>
-    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;"> XX min</td>
+    <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;"> 15 min</td>
   </tr>
   <tr>
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Participantes 👥</th>
     <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
       <ul style="margin: 0; padding-left: 20px;">
         <li>Grupo GA02 Completo.</li>
-        <li>Javier Berrocal (Profesor).</li>
+        <li>Javier Romero (Profesor).</li>
       </ul>
     </td>
   </tr>
@@ -269,7 +269,8 @@
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Temas tratados 📖</th>
     <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
       <ul style="margin: 0; padding-left: 20px;">
-        <li></li>
+        <li> Desarrollo de las tareas respecto a la fecha límite. </li>
+        <li> Uso de las opciones de "git merge". </li>
       </ul>
     </td>
   </tr>
@@ -277,7 +278,10 @@
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Errores encontrados 🛑</th>
     <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
       <ul style="margin: 0; padding-left: 20px;">
-        <li></li>
+        <li> Mal uso de "git merge". </li>
+        <li> Algunas historias de usuario no contaban con un commit por tarea. </li>
+        <li> Algunas tareas no contaban con el tiempo empleado en ellas (En Jira). </li>
+        <li> Acumulación de trabajo de sprints anteriores. </li>
       </ul>
     </td>
   </tr>
@@ -285,7 +289,9 @@
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Objetivos propuestos 🎯</th>
     <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
       <ul style="margin: 0; padding-left: 20px;">
-        <li></li>
+        <li> Utilizar la opción "--no-ff" para los "git merge". </li>
+        <li> Agregar registro de actividad en aquellas tareas que lo necesiten. </li>
+        <li> Terminar todas las tareas de cara al final del último sprint. </li>
       </ul>
     </td>
   </tr>
@@ -293,7 +299,8 @@
     <th style="text-align: left; border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2; width: 15%;">Conclusiones ✔</th>
     <td style="text-align: left; border: 1px solid #ddd; padding: 12px; vertical-align: top;">
       <ul style="margin: 0; padding-left: 20px;">
-        <li></li>
+        <li> Todos los "git merge" usan la opción "--no-ff". </li>
+        <li> El registro del tiempo de las actividades conviene hacerlo según se termina la tarea. </li>
       </ul>
     </td>
   </tr>
