@@ -45,7 +45,7 @@ Como se puede observar, se ha utilizado la estrategia de un *commit* por tarea y
 
 Para el primer sprint se ha generado el siguiente informe de trabajo completado:
 
-<img width="1596" height="536" alt="image" src="https://github.com/user-attachments/assets/dc9310cc-fbc0-462a-b8c0-26c88c14ced4" />
+<img width="1197" height="402" alt="image" src="https://github.com/user-attachments/assets/dc9310cc-fbc0-462a-b8c0-26c88c14ced4" />
 
 Este sprint comenzó con buen pie, tal y como muestra la línea verde (trabajo completado) situada por encima de la línea gris (directriz o tasa de evolución ideal). Sin embargo, al cabo de 1 o 2 días, y por razones ajenas al control del grupo, el desarrollo se quedó estancado durante gran parte del sprint.
 
