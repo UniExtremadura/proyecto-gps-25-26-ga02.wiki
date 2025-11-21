@@ -1,1 +1,84 @@
-Lorem Ipsum
+# Seguimiento del Desarrollo en Jira
+
+Conforme se ha ido desarrollando el proyecto de la asignatura ASEE, se ha utilizado Jira para dos propósitos principales:
+
+*   **[Gestión del proyecto en Jira](Gestión-del-proyecto-en-Jira)**.
+*   **Seguimiento del Desarrollo**.
+
+En este apartado nos centraremos en el **seguimiento del desarrollo**. Para ello, vamos a estructurar esta página en 3 partes, una para cada sprint.
+
+Antes de entrar en detalle en cada sprint, hablaremos de una serie de cuestiones y herramientas que han servido de apoyo para esta tarea.
+
+---
+
+### Metodología y Herramientas de Apoyo
+
+Durante las sesiones de laboratorio de la asignatura, aprovechábamos para realizar el *Sprint Planning* y el *Sprint Grooming*, así como la *Sprint Review* del sprint anterior y la *Sprint Retrospective*. Todas estas ceremonias eran supervisadas por el Scrum Master de nuestro grupo, tal y como se comentó en el apartado destinado a la gestión del proyecto en Jira.
+
+Además, todos los viernes de cada sprint realizábamos una reunión de alrededor de 2 horas de duración. En ellas, poníamos en común dudas sobre cómo implementar cada uno de los microservicios, tomábamos decisiones conjuntas sobre implementación, diseño del frontend, etcétera.
+
+#### Integración GitHub con Jira
+
+Se ha hecho uso de la integración de GitHub con Jira, tal y como fue indicado por el profesorado de la asignatura. Gracias a esta integración, se puede realizar un seguimiento más detallado y profundo desde la interfaz de Jira.
+
+Con ella, podemos visualizar:
+*   El número de *commits* dedicados a las tareas.
+*   Las ramas destinadas a cada historia de usuario.
+*   Las mejoras de calidad de vida que proporciona el uso de **Smart Commits**, permitiendo registrar el tiempo dedicado a cada tarea junto a un comentario de forma orgánica durante la implementación técnica.
+
+![Vista de la pestaña de Desarrollo en Jira](http://ruta/a/tu/captura-desarrollo-jira.png)
+
+#### Estrategia de Ramas y *Commits*
+
+Por otro lado, las ramas de los repositorios siguen una nomenclatura específica y tienen un aspecto similar al siguiente:
+
+![Vista de las ramas en el repositorio](http://ruta/a/tu/captura-ramas.png)
+
+Como se puede observar, se ha utilizado la estrategia de un *commit* por tarea y la opción `--no-ff` (no *fast-forwarding*) para los *merges*. Esto permite una vista en árbol del desarrollo, mucho más clara y comprensible.
+
+---
+
+## Sprint 1
+
+Para el primer sprint se ha generado el siguiente informe de trabajo completado:
+
+![Gráfica de Burndown - Sprint 1](http://ruta/a/tu/burndown-sprint1.png)
+
+Este sprint comenzó con buen pie, tal y como muestra la línea verde (trabajo completado) situada por encima de la línea gris (directriz o tasa de evolución ideal). Sin embargo, al cabo de 1 o 2 días, y por razones ajenas al control del grupo, el desarrollo se quedó estancado durante gran parte del sprint.
+
+Al final del mismo se observa cómo, en cuanto se tuvo tiempo, se reanudó la implementación, pero el sprint llegó a su fin con una implementación muy inferior a lo esperado.
+
+Por esta razón, se decidió en la *Sprint Retrospective* recolocar las actividades pendientes entre los dos sprints restantes, para intentar equilibrar la carga de trabajo.
+
+## Sprint 2
+
+Pasando al segundo sprint, obtenemos este informe:
+
+![Gráfica de Burndown - Sprint 2](http://ruta/a/tu/burndown-sprint2.png)
+
+De nuevo, se cometieron los mismos errores y la implementación se quedó muy corta respecto a lo esperado en este segundo sprint. La gráfica generada es prácticamente idéntica a la del primer sprint.
+
+## Sprint 3
+
+Por último, respecto al tercer sprint, tenemos el siguiente informe de trabajo realizado:
+
+![Gráfica de Burndown - Sprint 3](http://ruta/a/tu/burndown-sprint3.png)
+
+A lo largo de este sprint se pueden observar dos cosas:
+
+*   La primera, que el desarrollo se mantuvo por debajo de lo esperado por la directriz generada por Jira.
+*   La segunda, que el progreso fue mucho más notable respecto a los sprints anteriores, por lo que podemos concluir que hubo un aprendizaje de los errores pasados.
+
+En vistas de una fecha límite de entrega de la aplicación muy temprana, en la asignatura ASEE se decidió, por consenso grupal de todos los miembros, posponer la entrega, resultando en 1 semana más para la implementación.
+
+Debido a esta decisión, el desarrollo no se considera como fallido a fecha de redacción de este informe.
+
+---
+
+## Problemas Encontrados
+
+*(Aquí puedes detallar los principales problemas técnicos, de coordinación o de planificación que afectaron la velocidad del equipo)*
+
+## Conclusiones
+
+*(En este espacio puedes resumir las lecciones aprendidas a lo largo del proyecto, la eficacia del uso de Jira, y cómo la metodología Scrum ayudó o podría mejorarse en futuros proyectos)*
