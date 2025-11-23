@@ -107,7 +107,7 @@ Debido a esta decisión, el desarrollo no se considera como fallido a fecha de r
 ## Informe de flujo acumulado
 El diagrama de flujo acumulado es tal que así:
 
-<img width="1634" height="478" alt="image" src="https://github.com/user-attachments/assets/27ab1a25-a0dc-41c6-a2a9-539f85ceb2d5" />
+<img width="1226" height="359" alt="image" src="https://github.com/user-attachments/assets/27ab1a25-a0dc-41c6-a2a9-539f85ceb2d5" />
 
 
 Podemos concluir que el progreso de esta parte del proyecto se encuentra en **un 50% aproximadamente**.
