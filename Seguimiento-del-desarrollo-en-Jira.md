@@ -92,7 +92,8 @@ De nuevo, se cometieron los mismos errores y la implementación se quedó muy co
 
 Por último, respecto al tercer sprint, tenemos el siguiente informe de trabajo realizado:
 
-<img width="1194" height="396" alt="image" src="https://github.com/user-attachments/assets/cef7e327-724a-4292-bf44-38ffbd5a30ea" />
+<img width="1602" height="535" alt="image" src="https://github.com/user-attachments/assets/c39591b9-efbf-4db1-af9e-58134da562f8" />
+
 
 A lo largo de este sprint se pueden observar dos cosas:
 
@@ -106,7 +107,7 @@ Debido a esta decisión, el desarrollo no se considera como fallido a fecha de r
 ## Informe de flujo acumulado
 El diagrama de flujo acumulado es tal que así:
 
-<img width="1138" height="330" alt="image" src="https://github.com/user-attachments/assets/0199ef65-4ce2-4fd1-bcf0-351f21fe8978" />
+<img width="910" height="264" alt="image" src="https://github.com/user-attachments/assets/0199ef65-4ce2-4fd1-bcf0-351f21fe8978" />
 
 
 Podemos concluir que el progreso de esta parte del proyecto se encuentra en **un 50% aproximadamente**.
