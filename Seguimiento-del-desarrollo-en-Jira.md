@@ -39,6 +39,33 @@ Por otro lado, las ramas de los repositorios siguen una nomenclatura específica
 
 Como se puede observar, se ha utilizado la estrategia de un *commit* por tarea y la opción `--no-ff` (no *fast-forwarding*) para los *merges*. Esto permite una vista en árbol del desarrollo, mucho más clara y comprensible.
 
+Además de esto, se han protegido las ramas más sensibles: _**main**_ y _**develop**_.
+
+### Protecciones de Ramas
+
+#### **Protecciones en MAIN**
+- **Prohibición de borrado**: se impide que se pueda borrar la rama, bajo ningún concepto.
+- **Obligatorio el uso de *Pull Request* antes de hacer *merge***:
+  - Vistos buenos necesarios: 1.
+  - Invalidar aprobaciones anteriores si se hacen nuevos *commits* en la *Pull Request*, de esta forma se evita que se filtre a la rama código no revisado.
+  - Es obligatorio que la última versión de la *Pull Request* esté aprobada, para así no permitir que la persona que hizo la petición apruebe su propio cambio.
+  - Obligatorio resolver todos los comentarios antes de hacer *merge*, garantizando que no se ignore ninguna observación realizada.
+- **Prohibido el uso de *push* forzados** con `--force`.
+
+#### **Protecciones en DEVELOP**
+- **Prohibición de borrado**: se impide que se pueda borrar la rama, bajo ningún concepto.
+- **Obligatorio el uso de *Pull Request* antes de hacer *merge***:
+  - Vistos buenos necesarios: 0.
+  - Invalidar aprobaciones anteriores si se hacen nuevos *commits* en la *Pull Request*:  de esta forma se evita que se filtre a la rama código no revisado.
+  - Obligatorio resolver todos los comentarios antes de hacer *merge*, garantizando que no se ignore ninguna observación realizada.
+- **Prohibido el uso de *push* forzados** con `--force`.
+
+Las reglas en **Develop son más laxas** que en *Main* al no ser una rama tan crítica. Se han establecido 0 vistos buenos necesarios para las *Pull Requests* de Develop debido a que el equipo es reducido y con limitaciones de tiempo, lo que hace inviable esperar revisiones cruzadas sistemáticamente. Por el mismo motivo, no se requiere que la persona que aprueba la petición sea diferente de quien la creó.
+
+#### **Roles con Bypass**
+Los usuarios con los siguientes roles no se verán afectados por estas restricciones:
+- **Administrador de la organización.**
+
 ---
 
 ## Sprint 1
