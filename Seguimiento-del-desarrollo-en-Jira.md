@@ -92,7 +92,7 @@ De nuevo, se cometieron los mismos errores y la implementación se quedó muy co
 
 Por último, respecto al tercer sprint, tenemos el siguiente informe de trabajo realizado:
 
-<img width="1602" height="535" alt="image" src="https://github.com/user-attachments/assets/c39591b9-efbf-4db1-af9e-58134da562f8" />
+<img width="1282" height="428" alt="image" src="https://github.com/user-attachments/assets/c39591b9-efbf-4db1-af9e-58134da562f8" />
 
 
 A lo largo de este sprint se pueden observar dos cosas:
