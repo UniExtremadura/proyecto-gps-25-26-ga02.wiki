@@ -1,4 +1,4 @@
-# ☁️🔍 Práctica de SonarCloud  
+# ☁️🔍 Correcciones con SonarCloud  
 Esta página corresponde a la **Práctica de análisis estático con SonarCloud**, donde cada miembro del equipo documenta los **fallos detectados** y los **arreglos aplicados** durante el proceso de inspección del código.
 
 ---
