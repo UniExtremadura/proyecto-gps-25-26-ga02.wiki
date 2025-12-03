@@ -9,21 +9,15 @@ Esta página corresponde a la **Práctica de análisis estático con SonarCloud*
 
 ### 🧑‍💼 **1. Product Owner - Jorge Regalado del Barco**
 Microservicio: ""
-- **❌ Fallos detectados:**  
-  - *(Describe aquí los errores encontrados en su módulo / scripts / documentación automatizada si aplicara)*
 
-- **✔️ Arreglos realizados:**  
-  - *(Acciones correctivas aplicadas por este miembro)*
+#### Fallo_1
 
 ---
 
 ### 🧑‍🏫 **2. Scrum Master - Juan Barco Gil**
 Microservicio: ""
-- **❌ Fallos detectados:**  
-  - *(Incidencias halladas en automatizaciones, scripts, documentación o configuraciones supervisadas)*
 
-- **✔️ Arreglos realizados:**  
-  - *(Prácticas corregidas, configuraciones ajustadas o mejoras en calidad)*
+#### Fallo_1
 
 ---
 
@@ -85,21 +79,15 @@ De esta forma se elimina la duplicación de la cadena de URL, se facilita su man
 
 ### 👨‍💻 **4. Developer - Daniel Sánchez Parra**
 Microservicio: "Pagos"
-- **❌ Fallos detectados:**  
-  - *(Errores en métodos, variables no usadas, complejidad ciclomática, bugs detectados por SonarCloud…)*
 
-- **✔️ Arreglos realizados:**  
-  - *(Funciones optimizadas, eliminación de variables, tratamiento de errores, mejoras de legibilidad…)*
+#### Fallo_1
 
 ---
 
 ### 🔧 **5. DevOps / QA - Santiago Rodríguez-Arias Martínez-Berná**
 Microservicio: "Contenidos"
-- **❌ Fallos detectados:**  
-  - *(Problemas en pipeline, configuración de análisis, calidad del test coverage, warnings de seguridad…)*
 
-- **✔️ Arreglos realizados:**  
-  - *(Corrección CI/CD, actualización de reglas de calidad, ampliación de cobertura, ajustes en workflows…)*
+#### Fallo_1
 
 ---
 
