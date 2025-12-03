@@ -37,6 +37,7 @@ Se han unificado todas las comprobaciones del rol **"discográfica"** mediante l
 `label_name_2 = "discografica"`
 
 Con ello se evita la duplicación de literales, se corrige una comparación errónea que usaba "label_name_1" como texto en lugar de la variable, y se actualizan todas las validaciones (grupos, atributos, modo DEBUG y JWT) para usar estas constantes, mejorando la mantenibilidad y cumpliendo con las reglas de SonarQube.`
+
 --
 
 #### 📝 Ajuste del campo `artist_id` en el modelo
