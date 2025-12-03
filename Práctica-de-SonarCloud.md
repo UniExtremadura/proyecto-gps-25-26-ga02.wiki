@@ -23,18 +23,20 @@ Microservicio: ""
 
 ### 🧑‍💻 **3. Tech Lead - Jorge Morgado González**
 Microservicio: "Estadísticas"
-#### 🎧 Corrección del rol `discográfica` en el sistema de permisos
+#### 🎧 3.1 Corrección del rol `discográfica` en el sistema de permisos
 
 Se han unificado todas las comprobaciones del rol **"discográfica"** mediante la creación de dos constantes:`
 
+``` python
 `label_name_1 = "discográfica"`
 `label_name_2 = "discografica"`
+```
 
 Con ello se evita la duplicación de literales, se corrige una comparación errónea que usaba "label_name_1" como texto en lugar de la variable, y se actualizan todas las validaciones (grupos, atributos, modo DEBUG y JWT) para usar estas constantes, mejorando la mantenibilidad y cumpliendo con las reglas de SonarQube.`
 
 
 
-#### 📝 Ajuste del campo `artist_id` en el modelo
+#### 📝 3.2 Ajuste del campo `artist_id` en el modelo
 
 Se ha actualizado el campo `artist_id` para evitar valores `null` redundantes en base de datos y usar únicamente `blank=True`:
 
@@ -44,7 +46,7 @@ Con ello se alinea el modelo con las buenas prácticas de Django para CharField 
 
 
 
-#### 🔁 Refactor de `normalize_song_id`
+#### 🔁 3.3 Refactor de `normalize_song_id`
 
 Se ha refactorizado la función `normalize_song_id` extrayendo lógica repetida a constantes y funciones auxiliares:
 
@@ -56,7 +58,7 @@ Con ello se reduce la duplicación de código, se centraliza la extracción del 
 
 
 
-#### 👤 Unificación de la obtención del modelo de usuario en tests
+#### 👤 3.4 Unificación de la obtención del modelo de usuario en tests
 
 Se ha corregido el test sustituyendo el uso duplicado e inconsistente del nombre de la variable `User` por `_user`, para entrar dentro del formato correcto de definicion de variables:
 
@@ -67,7 +69,7 @@ Con este cambio se mejora la claridad del test y se cumple la regla de SonarClou
 
 
 
-#### 🌐 Centralización de la URL base del servicio de contenido
+#### 🌐 3.5 Centralización de la URL base del servicio de contenido
 
 Se ha definido una constante para la URL base del API externo y se ha reutilizado en todos los `getattr` y llamadas relacionadas:
 
@@ -87,7 +89,7 @@ Microservicio: "Pagos"
 ### 🔧 **5. DevOps / QA - Santiago Rodríguez-Arias Martínez-Berná**
 Microservicio: "Contenidos"
 
-#### 🔐 1. Protección de claves sensibles (`settings.py`)
+#### 🔐 5.1 Protección de claves sensibles (`settings.py`)
 
 Se han protegido las claves y tokens sensibles de `settings.py` haciendo
 uso de **variables de entorno**, evitando así su exposición en el
@@ -97,7 +99,7 @@ recomendaciones de SonarQube sobre manejo de secretos.
 
 ------------------------------------------------------------------------
 
-#### 🌐 2. Definición de la constante `BASE_URL` en `urls.py`
+#### 🌐 5.2 Definición de la constante `BASE_URL` en `urls.py`
 
 Se ha añadido la constante:
 
@@ -111,7 +113,7 @@ código.
 
 ------------------------------------------------------------------------
 
-#### 🔒 3. Restricción de validación de URL a HTTPS
+#### 🔒 5.3 Restricción de validación de URL a HTTPS
 
 La validación de URLs ha sido actualizada para **aceptar únicamente URLs
 con protocolo HTTPS**, garantizando comunicaciones seguras y cumpliendo
@@ -119,7 +121,7 @@ con los requisitos marcados por SonarQube.
 
 ------------------------------------------------------------------------
 
-#### 🚫 4. Deshabilitar `DEBUG` en entornos de producción
+#### 🚫 5.4 Deshabilitar `DEBUG` en entornos de producción
 
 Se ha verificado y corregido que la variable:
 
@@ -133,7 +135,7 @@ recomendadas.
 
 ------------------------------------------------------------------------
 
-#### 📝 5. Ajuste de campos: `blank=True` en lugar de `null=False`
+#### 📝 5.5 Ajuste de campos: `blank=True` en lugar de `null=False`
 
 Algunos campos del modelo se han modificado para permitir `blank=True`
 cuando corresponde, evitando inconsistencias y coincidiendo con las
@@ -141,7 +143,7 @@ buenas prácticas de Django y la verificación de SonarQube.
 
 ------------------------------------------------------------------------
 
-#### ⚠️ 6. Definición de la constante `ERROR_MESSAGE`
+#### ⚠️ 5.6 Definición de la constante `ERROR_MESSAGE`
 
 Se ha añadido la constante:
 
