@@ -88,6 +88,16 @@ De esta forma se elimina la duplicación de la cadena de URL, se facilita su man
 
 ------------------------------------------------------------------------
 
+#### ⭐ 3.6 Corrección del acceso dinámico al modelo `Rating`
+
+Se ha corregido el uso de `Rating` en las vistas y funciones relacionadas con valoraciones para usar siempre una única referencia al modelo con el formato correcto __rating:
+
+```python
+  Rating = get_rating_model()
+  __rating = get_rating_model()
+```
+
+------------------------------------------------------------------------
 ### 👨‍💻 **4. Developer - Daniel Sánchez Parra**
 Microservicio: "Pagos"
 
