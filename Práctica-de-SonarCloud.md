@@ -29,7 +29,7 @@ Microservicio: ""
 
 ### 🧑‍💻 **3. Tech Lead - Jorge Morgado González**
 Microservicio: "Estadísticas"
-## 🎧 Corrección del rol `discográfica` en el sistema de permisos
+#### 🎧 Corrección del rol `discográfica` en el sistema de permisos
 
 Se han unificado todas las comprobaciones del rol **"discográfica"** mediante la creación de dos constantes:
 
