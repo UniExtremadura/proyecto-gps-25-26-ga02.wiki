@@ -97,6 +97,8 @@ Se ha corregido el uso de `Rating` en las vistas y funciones relacionadas con va
   __rating = get_rating_model()
 ```
 
+Con ello se elimina el uso inconsistente de la variable Rating, y se usa con el nuevo formato para una mayor consistencia.
+
 ------------------------------------------------------------------------
 ### 👨‍💻 **4. Developer - Daniel Sánchez Parra**
 Microservicio: "Pagos"
