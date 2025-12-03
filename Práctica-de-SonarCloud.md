@@ -87,9 +87,72 @@ Microservicio: "Pagos"
 ### 🔧 **5. DevOps / QA - Santiago Rodríguez-Arias Martínez-Berná**
 Microservicio: "Contenidos"
 
-#### Fallo_1
+#### 🔐 1. Protección de claves sensibles (`settings.py`)
 
----
+Se han protegido las claves y tokens sensibles de `settings.py` haciendo
+uso de **variables de entorno**, evitando así su exposición en el
+repositorio.\
+Esta mejora incrementa la seguridad del proyecto y cumple con las
+recomendaciones de SonarQube sobre manejo de secretos.
+
+------------------------------------------------------------------------
+
+#### 🌐 2. Definición de la constante `BASE_URL` en `urls.py`
+
+Se ha añadido la constante:
+
+``` python
+BASE_URL = "/api/v1"
+```
+
+Con ello se centraliza la definición de la ruta base de la API,
+facilitando su mantenimiento y reduciendo duplicación de rutas en el
+código.
+
+------------------------------------------------------------------------
+
+#### 🔒 3. Restricción de validación de URL a HTTPS
+
+La validación de URLs ha sido actualizada para **aceptar únicamente URLs
+con protocolo HTTPS**, garantizando comunicaciones seguras y cumpliendo
+con los requisitos marcados por SonarQube.
+
+------------------------------------------------------------------------
+
+#### 🚫 4. Deshabilitar `DEBUG` en entornos de producción
+
+Se ha verificado y corregido que la variable:
+
+``` python
+DEBUG = False
+```
+
+no se habilite en producción (main), evitando exponer trazas y
+configuraciones sensibles, y cumpliendo con las normas de seguridad
+recomendadas.
+
+------------------------------------------------------------------------
+
+#### 📝 5. Ajuste de campos: `blank=True` en lugar de `null=False`
+
+Algunos campos del modelo se han modificado para permitir `blank=True`
+cuando corresponde, evitando inconsistencias y coincidiendo con las
+buenas prácticas de Django y la verificación de SonarQube.
+
+------------------------------------------------------------------------
+
+#### ⚠️ 6. Definición de la constante `ERROR_MESSAGE`
+
+Se ha añadido la constante:
+
+``` python
+ERROR_MESSAGE = "Parent genre not found"
+```
+
+Con el fin de evitar valores literales repetidos, mejorar la
+mantenibilidad y cumplir con las reglas de duplicación de SonarQube.
+
+------------------------------------------------------------------------
 
 ## 📌 Notas Finales
 Este documento actúa como registro del trabajo realizado en la plataforma **SonarCloud**, garantizando la trazabilidad de:
