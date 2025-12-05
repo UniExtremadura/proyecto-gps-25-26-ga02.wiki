@@ -26,3 +26,4 @@ Si quieres acceder a un apartado en concreto, a continuación se muestran los en
 - [📊 Estimación del proyecto](Estimación-del-Proyecto)
 - [🚀 Gestión del proyecto en Jira](Gestión-del-proyecto-en-Jira)
 - [🧩 Seguimiento del desarrollo en Jira](Seguimiento-del-desarrollo-en-Jira)
+- [🔍 Práctica de SonarCloud](Práctica-de-SonarCloud)
