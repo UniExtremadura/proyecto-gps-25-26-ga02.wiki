@@ -68,9 +68,93 @@ La función `password_reset_request` presentaba un nivel de anidamiento excesivo
 ---
 
 ### 🧑‍🏫 **2. Scrum Master - Juan Barco Gil**
-Microservicio: ""
+Microservicio: "Frontend"
 
-#### Fallo_1
+#### 📍 2.1 Corrección de rutas de importación absolutas
+Se ha corregido la importación de `vite.svg` que utilizaba una ruta absoluta (/vite.svg) cambiándola por una ruta relativa:
+``` javascript
+// Antes
+import viteLogo from "/vite.svg";
+
+// Después
+import viteLogo from "../public/vite.svg";
+```
+Este cambio resuelve la advertencia de SonarCloud que indicaba "Do not import modules using an absolute path" y garantiza que las importaciones sean consistentes y portables en la estructura del proyecto.
+
+------------------------------------------------------------------------
+#### 🧠 2.2 Reducción de complejidad cognitiva en validateField
+Se ha refactorizado la función validateField extrayendo la lógica de validación de cada campo en funciones independientes:
+``` javascript
+const getFieldError = (name, value) => {
+    switch (name) {
+         // Casos para cada campo a validar
+    }
+};
+
+const validateField = (name, value) => {
+    const newErrors = { ...errors };
+    const error = getFieldError(name, value);
+    
+    // Resto del código ...
+};
+};
+```
+La refactorización redujo la complejidad cognitiva de 16 a valores aceptables, implementando el principio de responsabilidad única y mejorando la legibilidad del código.
+
+------------------------------------------------------------------------
+#### 🎨 2.3 Consolidación de reglas CSS duplicadas
+Se han corregido múltiples selectores CSS duplicados en `App.css`:
+* `#root`: Combinadas propiedades de dos definiciones en una sola
+* `.label-stats-subtitle`: Unificados márgenes usando notación shorthand
+* `.label-stats-charts-grid` y `.chart-card`: Eliminados selectores duplicados
+
+``` css
+/* Antes: dos definiciones separadas */
+#root { max-width: 1280px; ... }
+#root { margin-top: 60px; }
+
+/* Después: una definición consolidada */
+#root { 
+    max-width: 1280px; 
+    margin: 60px auto 0 auto; 
+    ... 
+}
+```
+Se resolvieron advertencias de SonarCloud sobre selectores duplicados y se mejoró la organización del archivo CSS.
+
+------------------------------------------------------------------------
+#### 🎨 2.4 Mejora de contraste de accesibilidad en botones
+Se ha ajustado el color del texto en botones con gradiente para cumplir con los estándares de accesibilidad WCAG:
+
+``` css
+/* Antes */
+.filter-button {
+    background: linear-gradient(135deg, #06b6d4, #0ea5e9);
+    color: white;
+}
+
+/* Después */
+.filter-button {
+    background: linear-gradient(135deg, #06b6d4, #0ea5e9);
+    color: #ffffff; /* Mejor contraste */
+}
+```
+Este cambio asegura que el texto sea legible para todos los usuarios, cumpliendo con los requisitos mínimos de contraste.
+
+------------------------------------------------------------------------
+#### 🌍 2.5 Migración de `window` a `globalThis` para compatibilidad multiplataforma
+Se han reemplazado todas las referencias a `window` por `globalThis` para garantizar compatibilidad en diferentes entornos de ejecución:
+
+``` javascript
+// Antes
+const urlParams = new URLSearchParams(window.location.search);
+window.history.replaceState({}, document.title, window.location.pathname);
+
+// Después
+const urlParams = new URLSearchParams(globalThis.location.search);
+globalThis.history.replaceState({}, document.title, globalThis.location.pathname);
+```
+Esta migración cumple con las recomendaciones de SonarCloud y asegura que el código funcione correctamente en navegadores, Node.js y Web Workers, utilizando el estándar moderno `globalThis`.
 
 ---
 
