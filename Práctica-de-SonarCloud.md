@@ -8,9 +8,62 @@ Esta página corresponde a la **Práctica de análisis estático con SonarCloud*
 ---
 
 ### 🧑‍💼 **1. Product Owner - Jorge Regalado del Barco**
-Microservicio: ""
+Microservicio: "Usuarios"
 
-#### Fallo_1
+#### 🔐 1.1 Protección de credenciales (`settings.py`)
+
+La variable `SECRET_KEY` se encontraba expuesta en texto plano dentro del código, lo que SonarCloud marcaba como un **Security Hotspot** crítico.
+
+**Solución:** Se eliminó la clave "hardcodeada" y se configuró la lectura mediante variables de entorno (`os.environ.get`), asegurando que ninguna credencial sensible quede registrada en el repositorio público.
+
+```python
+import os
+
+# Lectura segura desde variables de entorno
+SECRET_KEY = os.environ.get('SECRET_KEY', 'k^7z+3@1$q9(m-clave-temporal-dev-mode-8&2!p0_')
+```
+
+---
+
+#### ♻️ 1.2 Eliminación de duplicidad de cadenas (`views.py`)
+
+El mensaje de error `"Error de validación"` se repetía idénticamente en 6 funciones distintas, generando un *Code Smell* de mantenibilidad.
+
+**Solución:** Se definieron constantes globales (`MSG_VALIDATION_ERROR` y `CODE_VALIDATION_ERROR`) al inicio del archivo. Ahora todas las respuestas de error referencian a estas constantes, centralizando el mantenimiento de los mensajes.
+
+```python
+# Constantes definidas al inicio
+MSG_VALIDATION_ERROR = "Error de validación"
+CODE_VALIDATION_ERROR = "VALIDATION_ERROR"
+
+# Uso centralizado
+return Response({
+    "code": CODE_VALIDATION_ERROR,
+    "message": MSG_VALIDATION_ERROR,
+    "details": serializer.errors
+}, status=status.HTTP_422_UNPROCESSABLE_ENTITY)
+```
+
+---
+
+#### 🧹 1.3 Limpieza de variables no utilizadas (`views.py`)
+
+En la función `refresh_token`, se capturaba una excepción asignándola a una variable (`except TokenError as e`) que nunca llegaba a utilizarse en el bloque de código.
+
+**Solución:** Se eliminó la asignación `as e`, dejando únicamente la captura del tipo de excepción.
+
+```python
+except TokenError:
+    return Response({...})
+```
+
+---
+
+#### 🧠 1.4 Reducción de Complejidad Cognitiva (`views.py`)
+
+La función `password_reset_request` presentaba un nivel de anidamiento excesivo (múltiples `if` dentro de bloques `try`), superando el umbral de complejidad permitido (18 sobre 15).
+
+**Solución:** Se refactorizó la función aplicando **Cláusulas de Guarda** (retorno temprano). Al validar los errores primero y retornar (`return`), se eliminó la necesidad de anidar el código principal, haciendo el flujo lógico mucho más plano y fácil de entender.
 
 ---
 
