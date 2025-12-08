@@ -240,7 +240,50 @@ Con ello se elimina el uso inconsistente de la variable Rating, y se usa con el 
 ### 👨‍💻 **4. Developer - Daniel Sánchez Parra**
 Microservicio: "Pagos"
 
-#### Fallo_1
+#### 🛠️ Correcciones Aplicadas según SonarCloud
+
+*(Microservicio de Pagos)*
+
+A continuación se detallan las mejoras realizadas tras el análisis de **SonarCloud**, centradas en aumentar la **seguridad**, **mantenibilidad** y **fiabilidad** del microservicio de pagos.
+
+---
+
+##### 🔐 1. Protección de claves sensibles (`settings.py`)
+
+Se eliminaron del código todas las claves sensibles de Django y Stripe, incluyendo `SECRET_KEY`, `STRIPE_PUBLIC_KEY`, `STRIPE_SECRET_KEY` y `STRIPE_WEBHOOK_SECRET`.
+Ahora se cargan desde **variables de entorno**, evitando su exposición en el repositorio y cumpliendo con las recomendaciones de seguridad de SonarCloud.
+
+---
+
+##### 🌐 2. Eliminación de duplicación del prefijo de API (`urls.py`)
+
+Se creó la constante:
+
+```python
+API_PREFIX = "api/v1/"
+```
+
+Con ello se eliminó la repetición del literal `"api/v1/"` en varias rutas, centralizando su definición y facilitando la evolución del versionado de la API.
+Esta mejora incrementa la mantenibilidad del módulo de rutas.
+
+---
+
+##### 🧹 3. Sustitución de variable sin uso (`payments/services.py`)
+
+La variable `created`, obtenida mediante `get_or_create`, no se utilizaba.
+Para expresar explícitamente que el valor se descarta, se reemplazó por `_`, siguiendo las buenas prácticas de Python y aclarando la intención del código.
+
+---
+
+##### 📝 4. Mejora de la accesibilidad de tablas HTML (`invoice.html`)
+
+La tabla de la plantilla de factura no incluía cabeceras `<th>`.
+Se añadió una sección `<thead>` con las columnas correspondientes, cumpliendo con los estándares de accesibilidad (WCAG 2.0) y aumentando la fiabilidad del marcado HTML.
+
+---
+
+✔️ **Tras aplicar estas correcciones, SonarCloud confirma la resolución de las incidencias y la mejora global de la calidad y seguridad del microservicio de pagos.**
+
 
 ------------------------------------------------------------------------
 
